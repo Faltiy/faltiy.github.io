@@ -1,0 +1,4 @@
+# Treat minified vendor scripts as binary so git doesn't normalize line
+# endings inside the bundle (which would inflate diffs and could change
+# downstream content).
+globe-ddos-map/vendor/*.min.js binary
