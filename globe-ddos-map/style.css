@@ -1,0 +1,106 @@
+/* Globe DDoS map page styles. Lives next to index.html, so it must scope
+ * itself carefully to avoid colliding with the parent page if anyone inlines
+ * it elsewhere later. */
+
+.map-header {
+  margin-bottom: 24px;
+}
+
+.map-header .back-link {
+  display: inline-block;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+.map-header p {
+  max-width: 70ch;
+  color: #8b949e;
+  line-height: 1.5;
+}
+
+.stats {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.stats .stat {
+  background: #161b22;
+  border: 1px solid #21262d;
+  border-radius: 8px;
+  padding: 12px 16px;
+  min-width: 140px;
+}
+
+.stats .stat span {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #58a6ff;
+  font-variant-numeric: tabular-nums;
+}
+
+.stats .stat label {
+  display: block;
+  font-size: 0.8rem;
+  color: #8b949e;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.controls button {
+  background: #21262d;
+  border: 1px solid #30363d;
+  color: #e6edf3;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.controls button:hover {
+  background: #30363d;
+}
+
+.controls button[aria-pressed="true"] {
+  background: #1f6feb;
+  border-color: #1f6feb;
+  color: white;
+}
+
+.controls label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #8b949e;
+  font-size: 0.9rem;
+}
+
+.controls input[type="range"] {
+  width: 140px;
+}
+
+#globe-container {
+  width: 100%;
+  height: min(70vh, 640px);
+  background: #05080f;
+  border: 1px solid #21262d;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.map-footer {
+  margin-top: 16px;
+  color: #8b949e;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}

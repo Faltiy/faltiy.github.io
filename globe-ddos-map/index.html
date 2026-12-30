@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Globe DDoS Map | Aiden Ringgold</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- globe.gl is a UMD bundle that exposes window.Globe -->
+  <script src="https://unpkg.com/globe.gl"></script>
+</head>
+
+<body>
+
+  <header class="map-header">
+    <a class="back-link" href="../">&#8592; Back to portfolio</a>
+    <h1>Globe DDoS Map</h1>
+    <p>
+      Live visualization of simulated global DDoS traffic. Each arc is one
+      attack sourced from a randomized origin to a randomized target, weighted
+      by an exponentially distributed size in Gbps.
+    </p>
+  </header>
+
+  <section class="stats">
+    <div class="stat"><span id="stat-active">0</span><label>active arcs</label></div>
+    <div class="stat"><span id="stat-rate">0</span><label>events / sec</label></div>
+    <div class="stat"><span id="stat-bandwidth">0</span><label>peak Gbps</label></div>
+  </section>
+
+  <section class="controls">
+    <button id="toggle-pause" type="button">Pause</button>
+    <button id="toggle-heatmap" type="button" aria-pressed="false">Heatmap</button>
+    <label>
+      Speed
+      <input id="speed" type="range" min="1" max="20" value="6">
+    </label>
+    <label>
+      <input id="autospin" type="checkbox" checked>
+      Auto-rotate
+    </label>
+  </section>
+
+  <div id="globe-container" aria-label="Rotating 3D globe of DDoS traffic"></div>
+
+  <footer class="map-footer">
+    <p>
+      Data in this demo is generated locally with a seeded PRNG per UTC day. No
+      real telemetry is sent or received. Built with
+      <a href="https://github.com/vasturiano/globe.gl">globe.gl</a> on top of
+      <a href="https://threejs.org/">three.js</a>.
+    </p>
+  </footer>
+
+  <script src="attacks.js"></script>
+  <script src="globe.js"></script>
+</body>
+
+</html>
