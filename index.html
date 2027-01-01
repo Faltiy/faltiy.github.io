@@ -27,7 +27,45 @@
   </section>
 
   <section>
-    <h2>Projects</h2>
+    <h2>Main Project</h2>
+
+    <div class="project main">
+      <h3>bloodchess</h3>
+
+      <p>
+        A chess engine written from scratch in Blood. It's rated about 2650, which is a rough estimate from 400 fast games against Stockfish with its strength turned down.
+      </p>
+
+      <div class="replay">
+        <div id="board" role="img" aria-label="Chess board replaying a game that bloodchess won with the black pieces"></div>
+
+        <div class="controls">
+          <button id="back" type="button">Back</button>
+          <button id="play" type="button">Play</button>
+          <button id="next" type="button">Next</button>
+          <input id="slider" type="range" min="0" value="0" aria-label="Move">
+          <span id="move"></span>
+        </div>
+
+        <p class="tech">
+          bloodchess (Black, at the bottom) beats Stockfish 16 limited to a 2500 rating. Both had 0.3 seconds per move.
+        </p>
+      </div>
+
+      <ul>
+        <li>Searches millions of positions per second on one core</li>
+        <li>Works in any chess program that supports UCI</li>
+        <li>Move generator checked against Stockfish on thousands of positions</li>
+        <li>Next up: a neural net trained only on its own games</li>
+      </ul>
+
+      <a href="https://github.com/Faltiy/bloodchess">View on GitHub</a> |
+      <a href="https://github.com/Faltiy/bloodchess/blob/main/docs/writeup.md">How it works</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Other Projects</h2>
 
     <div class="project">
       <h3>Solar System Sandbox</h3>
@@ -96,5 +134,6 @@
     </p>
   </section>
 
+  <script src="game.js"></script>
 </body>
 </html>
